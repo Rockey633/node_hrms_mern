@@ -1,0 +1,16 @@
+{
+  "name": "hram-pro-mern",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HRAM PROFESSIONAL - Enterprise Multi-Tenant HR, Biometric Attendance, Face Kiosk & Payroll Platform (MERN Stack)",
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "seed": "npm --prefix server run seed",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "dev": "npx concurrently -n API,WEB -c blue,cyan \"npm run dev:server\" \"npm run dev:client\"",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "test": "npm --prefix server test"
+  }
+}
